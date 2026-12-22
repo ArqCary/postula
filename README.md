@@ -2,7 +2,7 @@
 
 **Postula** es una aplicación web para organizar y dar seguimiento a una búsqueda de empleo de forma centralizada, permitiendo gestionar empresas, vacantes, postulaciones, entrevistas y notas en un solo lugar.
 
-Estado: en diseño
+Estado: definiendo historias
 
 ## Problema que resuelve
 
